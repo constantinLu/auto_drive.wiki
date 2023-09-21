@@ -1,4 +1,4 @@
-# Privacy Policy
+
 
 Last updated: September 21, 2023
 
